@@ -1,0 +1,110 @@
+/* Tổng quát */
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #fafafa;
+}
+
+/* A. Header */
+.header {
+    background: linear-gradient(to right, #004e92, #000428);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* B. Menu */
+.menu {
+    background: #333;
+}
+.menu ul {
+    display: flex; /* Dàn hàng ngang */
+    justify-content: center;
+    list-style: none;
+    margin: 0; padding: 0;
+}
+.menu a {
+    color: white;
+    text-decoration: none;/* xóa gạch chân */
+    padding: 15px 20px;
+    display: block;
+}
+.menu a:hover {
+    background: orange;
+    color: black;
+}
+
+/* C. Container */
+.container {
+    width: 1100px;
+    margin: auto;
+    padding: 20px; 
+}
+
+/* D. Card khóa học */
+.card-wrapper {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;/* cong viền */
+    box-shadow: 2px 2px 10px #ccc;/* làm nổi */
+    flex: 1; /* Chia đều 3 cột */
+    text-align: center;
+}
+.card:hover {
+    transform: translateY(-5px); /* Nổi lên nhẹ */
+}
+
+/* E. Bảng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th {
+    background: #004e92;
+    color: white;
+    padding: 10px;
+}
+td {
+    border: 1px solid #ddd;/* viền bảng */
+    padding: 10px;
+}
+tr:hover {
+    background: #eee;
+}
+
+/* F. Form */
+.form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #ccc;
+}
+.form input, .form select, .form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+.form input:focus {
+    border-color: orange;
+}
+
+/* G. Footer */
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+.dki{
+    background-color: #0088ff;
+    
+    width: 100%;
+}
